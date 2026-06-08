@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Otomí en Temoaya</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+
+<header class="text-center">
+    <div class="container">
+        <h1>Cultura Otomí en Temoaya</h1>
+        <p>Jiquipilco el Viejo</p>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Otomí</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tradiciones">Tradiciones</a></li>
+                <li class="nav-item"><a class="nav-link" href="#artesanias">Artesanías</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gastronomia">Gastronomía</a></li>
+                <li class="nav-item"><a class="nav-link" href="#vestimenta">Vestimenta</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+-------
+<!-- TRADUCTOR OTOMÍ -->
+
+<section id="traductor" class="bg-light">
+    <div class="container">
+        <h2>Lengua Otomí (Traductor interactivo)</h2>
+        <p>Escribe una palabra en otomí o español:</p>
+
+        <div class="row g-2">
+            <div class="col-md-5">
+                <input type="text" id="entrada" class="form-control" placeholder="Ej: kamadi / gracias">
+            </div>
+
+            <div class="col-md-3">
+                <select id="direccion" class="form-select">
+                    <option value="otomi-es">Otomí → Español</option>
+                    <option value="es-otomi">Español → Otomí</option>
+                </select>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-success w-100" onclick="traducir()">Traducir</button>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-secondary w-100" onclick="hablar()">🔊 Audio</button>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <h4>Resultado:</h4>
+            <p id="resultado" class="fw-bold text-success"></p>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section id="formulario" class="bg-light">
+    <div class="container">
+    <h4>Agregar nueva palabra</h4>
+
+    <div class="row g-2">
+        <div class="col-md-4">
+            <input type="text" id="nuevaOtomi" class="form-control" placeholder="Otomí">
+        </div>
+
+        <div class="col-md-4">
+            <input type="text" id="nuevoEspanol" class="form-control" placeholder="Español">
+        </div>
+
+        <div class="col-md-4">
+            <button class="btn btn-primary w-100" onclick="agregarPalabra()">Guardar</button>
+        </div>
+    </div>
+    </div>
+</section>
+---------
+<section id="historia" class="container">
+    <h2>Historia</h2>
+    <p>Temoaya es uno de los principales centros de la cultura otomí en México ya que ,Temoaya proviene del náhuatl Temoayan, que se compone de los vocablos Temoa, derivado del verbo temo, “bajar o descender”, y de yan, que es el efecto de la acción, por lo tanto Tem,oaya significa "Lugar donde se desciende" o "Cuesta abajo" La presencia humana en Temoaya data de la época prehistórica, ya que así lo demuestran diversos vestigios arqueológicos como utensilios, herramientas, figuras humanas y los restos de un mamut encontrados en los alrededores del municipio. Algunos autores afirman que "los otomíes son un pueblo de un muy remoto pasado..., una especie de primeros habitantes de aldeas, villas y ciudades en el centro de México", con presencia en la zona desde el Preclásico. El Códice García Granados señala un intenso poblamiento del valle de Toluca a principios del siglo XII; lo que ha permitido afirmar que Xiquipilco (hoy Jiquipilco el Viejo), antecedente del pueblo de Temoaya, fundado hacia el año 1220.
+
+No hay documentos que mencionen la existencia de Temoaya en aquella época. Parece ser que este pueblo surgió como una división de Xiquipilco, a raíz de la conquista emprendida por los aztecas a fines del siglo XV. La tradición afirma que la cuenta de los años marcaba 12 tochtli-1478 - cuando Tlilcuetzpalin, legendario señor de los otomíes, enfrentó valerosamente al poderoso gobernante mexica Axayácatl, que ambicionaba dominar la zona.
+
+El primer contacto con los españoles ocurrió hacia 1521, cuando Gonzalo de Sandoval emprendió la conquista de Matlatzinco. Poco después, fray Alonso Antonio Rangel inició la evangelización de los otomíes y Xiquipilco quedó bajo la advocación del apóstol Santiago. Por la misma época, este pueblo empezó a contar con su propio cabildo; además fue concedido en Encomienda a Pedro Núñez, maese de Roa, quien inició el reparto de tierras a los españoles, con las que más tarde habrían de fundarse las primeras haciendas de la comarca.....</p>
+            <div class="col-md-6">
+                <img src="img/OIP (1).WEBP"  class="img-fluid gallery-img1">
+            </div>
+
+</section>
+
+<section id="tradiciones" class="bg-light">
+    <div class="container">
+        <h2>Tradiciones</h2>
+        <p>La fiesta más importante es la del Apóstol Santiago, celebrada el 25 de julio con misas, procesiones, ofrendas florales, música, danzas de apaches y santiaguero, cohetes y juegos pirotécnicos www.temoaya.gob.mx+1. Otra tradición destacada es la Desvelada Otomí, una celebración previa a las bodas donde las familias se reúnen, conviven y bailan hasta el amanecer, seguida de la ceremonia religiosa y la celebración en casa del novio www.mexicodesconocido.com.mx.
+
+Danzas y expresiones culturales
+La danza otomí es un pilar de la identidad cultural de Temoaya, preservando rituales ancestrales que reflejan la cosmovisión y la historia del pueblo www.mexicodesconocido.com.mx. Además, la charrería a campo traviesa se practica en Temoaya como antaño, siendo casi única en la región www.temoaya.gob.mx.
+
+Artesanías y producción tradicional
+Temoaya es reconocido por sus tapetes anudados a mano, considerados entre los mejores del mundo por su calidad y diseños originales www.temoaya.gob.mx+1. También se elaboran ayates, fajas, chincuetes y sarapes en telares rudimentarios de herencia prehispánica, enriquecidos con bordado y deshilado. Estas artesanías reflejan la historia y la magia de la cultura otomí y constituyen una fuente importante de economía local www.temoaya.gob.mx+1.
+
+Tianguis y gastronomía
+El tianguis dominical conserva reminiscencias prehispánicas, como el trueque y la vestimenta tradicional de las mujeres otomíes www.temoaya.gob.mx. En él se pueden encontrar pulque, longaniza, hongos de monte, capulines, utensilios de barro y textiles tradicionales. La gastronomía típica incluye mole de pipián con charales, papas con charales, trucha, pollo con mole rojo, arroz rojo, longaniza y chicharrón de puerco todosloshechos.es.
+
+Identidad y lengua
+La población de Temoaya mantiene viva la lengua otomí o hñähñu, parte de la familia otomangue, y preserva sus tradiciones, organización social y festividades, reflejando un fuerte sentido de identidad cultural que ha perdurado desde la época prehispánica hasta la actualidad www.studocu.com+1.
+En conjunto, las tradiciones de Temoaya representan un enlace entre la historia prehispánica, la herencia colonial y la vida contemporánea, destacando la riqueza cultural de la comunidad otomí y su influencia en la vida social, religiosa y artística del municipio.
+
+
+</p>
+ <div class="col-md-6">
+                <img src="img/OIP.WEBP"  class="img-fluid gallery-img1">
+            </div>
+    </div>
+</section>
+
+<section id="artesanias" class="container">
+    <h2>Artesanías</h2>
+    <p>Los tapetes anudados a mano son la artesanía más emblemática del municipio. Su elaboración comenzó en 1969 mediante un programa del Gobierno mexicano que enseñó la técnica de anudado similar a la de Irán y Pakistán. Cada tapete se realiza en telar vertical, usando lana Lincoln importada y algodón, con un promedio de 140,000 nudos por metro cuadrado, requiriendo aproximadamente 40 días de trabajo con jornadas de 8 a 9 horas. Los diseños incorporan iconografía otomí, huichol, mazahua y colonial, destacando por su colorido y simbolismo cultural www.mexicodesconocido.com.mx+2.
+
+Textiles y vestimenta tradicional
+Temoaya también produce fajas en telar de cintura, gabanes en telar de pedal, sarapes y prendas bordadas. Estas piezas reflejan técnicas ancestrales y se elaboran con fibras naturales, manteniendo viva la identidad otomí turismo.edomex.gob.mx+2.
+
+Fibras vegetales y utilitarios
+Los artesanos crean ayates de ixtle de maguey, chincuetes, cestas y otros objetos de fibras vegetales. Aunque algunas técnicas prehispánicas han disminuido por cambios en la economía local, todavía se conservan productos que combinan funcionalidad y tradición tradicionescultura.com.mx+1.
+
+Alfarería y gastronomía
+La alfarería es otra rama artesanal importante, con piezas utilitarias y decorativas. Además, la gastronomía local complementa la oferta artesanal, integrando la cultura y tradiciones de Temoaya en la experiencia turística turismo.edomex.gob.mx+1.
+
+Resumen
+En conjunto, las artesanías de Temoaya incluyen tapetes, textiles, bordados, fajas, gabanes, ayates, chincuetes, sarapes, artículos de alfarería y productos de fibras vegetales, todas ellas expresiones de la herencia cultural otomí y de la creatividad de sus habitantes, con reconocimiento nacional e internacional</p>
+ <div class="col-md-6">
+                <img src="img/OIP (2).WEBP"  class="img-fluid gallery-img1">
+            </div>
+</section>
+
+<section id="gastronomia" class="bg-light">
+    <div class="container">
+        <h2>Gastronomía</h2>
+        <ul>
+            <li>Tamales</li>
+            <li>Atole</li>
+            <li>Barbacoa</li>
+            <li>Hongos y quelites Mole de pipián con charales y quelites
+Papas con charales
+Tacos de quelites (cenizos, corazones, malvas, chivitos, quintoniles, berros, trébol,hongos seta, etc.)
+Variedad de truchas
+Pollo con mole rojo
+Arroz rojo
+Longaniza típica
+Chicharrón de puerco
+Hongos setas
+Gusanos de maguey en temporada
+Taco placero (acociles, pescado, sacamichis, queso, cilantro, aguacate, etc.)
+Flor de calabaza
+Pulque
+Barbacoa de carnero</li>
+        </ul>
+    </div>
+</section>
+
+<section id="vestimenta" class="container">
+    <h2>Vestimenta</h2>
+    <p>Chincuete: Es la falda tradicional, amplia y larga, hecha de lana o manta, que puede medir entre 2.5 y 3 metros para permitir hasta 12 dobleces, uno por cada mes del año. Los colores más comunes para el uso cotidiano son negro con rayas azules, blancas o moradas, mientras que para eventos especiales se utilizan tonos como el “moradito” similar al capulín. Se sujeta con una faja bordada, que antiguamente se elaboraba completamente a mano, técnica que hoy pocas mujeres dominan www.milenio.com+2.
+Blusa: Generalmente de popelina o manta blanca, de manga corta, con bordados que incluyen motivos florales, animales o geométricos. La blusa se combina con el chincuete y se ajusta con el ceñidor bordado todosloshechos.es+1.
+Quexquemetl: Es una prenda superior de algodón o lana, usada sobre la blusa, que puede presentar varios colores y bordados, y es característica de la indumentaria otomí visitaguiadatemoaya.blogspot.com.
+
+Accesorios y calzado
+El atuendo se complementa con rebozos, huaraches y morrales típicos, que forman parte de la vestimenta cotidiana y ceremonial. Los accesorios no solo cumplen una función práctica, sino que también reflejan la tradición artesanal de la región www.temoaya.gob.mx.
+
+Significado cultural
+La vestimenta no es solo estética, sino un símbolo de identidad y resistencia cultural. Las mujeres otomíes de Temoaya mantienen viva esta tradición pese a la modernización y la discriminación, preservando técnicas ancestrales de tejido, bordado y anudado que reflejan la cosmovisión y la historia de su pueblo www.milenio.com+2.
+
+Uso cotidiano y ceremonial
+Cotidiano: Chincuete negro con rayas de colores, blusa blanca y faja.
+Eventos especiales: Modelos más elaborados con colores vivos y bordados detallados, especialmente en bodas y fiestas patronales www.milenio.com+1.
+La vestimenta de Temoaya es un ejemplo de cómo la tradición y la identidad cultural se expresan a través del arte textil, manteniendo viva la herencia otomí en la vida diaria y en celebraciones importantes.
+
+</p>
+    <div class="row g-2">
+            <div class="col-md-6">
+                <img src="img/vestimenta.jpeg"  class="img-fluid gallery-img1">
+            </div>
+
+            <div class="col-md-6">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+
+            
+</section>
+
+<!-- GALERÍA -->
+<!-- GALERÍA CON MODAL -->
+<section id="galeria" class="bg-light">
+    <div class="container">
+        <h2>Galería</h2>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <img src="img/temoaya.webp" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/temoaya.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/temoaya.webp"
+                     class="img-fluid gallery-img"
+                     src="img/Temoaya.jpg" 
+                     >
+            </div>
+
+        </div>
+    </div>
+}  
+</section>
+
+
+
+<footer>
+    <p>&copy; 2026 Cultura Otomí</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
